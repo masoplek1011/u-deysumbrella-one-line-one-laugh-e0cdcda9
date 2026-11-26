@@ -6,7 +6,7 @@
 
 A single funny line for make.fun's "One Line, One Laugh" bounty — a therapist who proves the patient's abandonment issues by walking out mid-session. The diagnosis is demonstrated, not explained.
 
-> My therapist said I have abandonment issues, then walked out halfway through our session.
+> My therapist said I can't handle being left, then walked out halfway through our session.
 
 ## Run it
 

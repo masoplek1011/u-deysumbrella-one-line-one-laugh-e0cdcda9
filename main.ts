@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // One funny line: a therapist who proves the diagnosis by walking out.
 const LINE =
-  "My therapist said I have abandonment issues, then walked out halfway through our session.";
+  "My therapist said I can't handle being left, then walked out halfway through our session.";
 
 if (LINE.length < 1 || LINE.length > 140) {
   throw new Error(`line must be 1-140 characters, got ${LINE.length}`);
